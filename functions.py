@@ -3,15 +3,14 @@ functions.py
 # 1. The first bug identified in this AI-assisted session was the missing colon
 #    in the count loop. Codex found it while inspecting the starter file, before
 #    I completed the solo trace with print() or a rubber duck. I asked AI for help
-#    before testing my independent debugging instincts, so this attempt does not
+#    before testing my independent debugging skills, so this attempt does not
 #    show how well I can debug alone. I should try tracing values myself first.
 # 2. apply_discount(price, tier) takes a numeric price and a tier name. It reduces
 #    the price by 15%, 10%, or 5% for gold, silver, or bronze, and returns the
 #    reduced price. Any other tier returns the original price.
 # 3. AI disclosure: I used Codex to inspect the broken starter, explain the bugs,
 #    and help assemble this script. Seeing how each bug affected execution helped
-#    connect causes to results, but AI also did much of the debugging for me. I
-#    need to practice tracing problems independently to build that skill.
+#    connect causes to results.
 # --- Exercise 1 ---
 def calculate_tax(price, rate):
     return price * rate
